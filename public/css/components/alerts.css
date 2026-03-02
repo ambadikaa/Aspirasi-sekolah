@@ -1,0 +1,30 @@
+.alert {
+    border-radius: 0.75rem;
+    border: 1px solid;
+    padding: 1rem 1.5rem;
+    backdrop-filter: blur(10px);
+}
+
+.alert-success {
+    background: rgba(34, 197, 94, 0.1);
+    border: 1px solid rgba(40, 160, 84, 0.3);
+    color: #86efac;
+}
+
+.alert-danger {
+    background: rgba(248, 113, 113, 0.1);
+    border: 1px solid rgba(248, 113, 113, 0.3);
+    color: #fca5a5;
+}
+
+.alert-warning {
+    background: rgba(245, 158, 11, 0.15);
+    border-color: var(--accent-warning);
+    color: #fcd34d;
+}
+
+.alert-info {
+    background: rgba(6, 182, 212, 0.15);
+    border-color: var(--accent-info);
+    color: #67e8f9;
+}

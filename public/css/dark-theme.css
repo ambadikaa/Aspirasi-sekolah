@@ -1,0 +1,28 @@
+
+.table .btn {
+    padding: 0.35rem 0.6rem;
+    font-size: 0.75rem;
+    border-radius: 0.5rem;
+    box-shadow: none;
+}
+
+.table .btn-warning {
+    background: rgba(245, 158, 11, 0.15);
+    color: #fbbf24;
+    border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.btn-warning:hover {
+    background: #334155;
+}
+
+.table .btn-danger {
+    background: rgba(239, 68, 68, 0.15);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.table .btn-danger:hover {
+    background: rgba(239, 68, 68, 0.25);
+}
+

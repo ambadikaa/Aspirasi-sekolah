@@ -1,0 +1,34 @@
+.badge {
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    font-size: 0.875rem;
+    letter-spacing: 0.025em;
+}
+
+.badge-status {
+    padding: 0.5rem 1.25rem;
+    font-size: 0.875rem;
+    box-shadow: var(--shadow-sm);
+}
+     /*daftar aspirasi*/
+
+.bg-warning {
+    background: linear-gradient(135deg, #fda50d 0%, #1d2b1d 100%) !important;
+}
+
+.bg-primary {
+    background: linear-gradient(135deg, #497fd4 0%, #1d2b1d 100%) !important;
+}
+
+.bg-success {
+    background: linear-gradient(135deg, #10b981 0%, #1d2b1d 100%) !important;
+}
+
+.bg-danger {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+}
+
+.bg-info {
+    background: linear-gradient(135deg, #084b57 0%, #084b57 100%) !important;
+}

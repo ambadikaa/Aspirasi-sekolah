@@ -1,0 +1,35 @@
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+.text-primary {
+    color: var(--accent-primary) !important;
+}
+
+.text-success {
+    color: var(--accent-success) !important;
+}
+
+.text-warning {
+    color: var(--accent-warning) !important;
+}
+
+.text-danger {
+    color: var(--accent-danger) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+a {
+    color: var(--accent-primary);
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+a:hover {
+    color: var(--accent-secondary);
+    text-decoration: none;
+}

@@ -1,0 +1,44 @@
+.hero-section {
+    background: linear-gradient(135deg, #0d1117 0%, #1e293b 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, transparent 70%);
+    animation: pulse 4s infinite;
+}
+
+.feature-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-xl);
+    border-color: var(--accent-primary);
+}
+
+.icon-box {
+    background: var(--gradient-primary);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.profile-dropdown {
+    overflow: hidden;
+    max-width: 280px;
+}
+
+.profile-dropdown img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}

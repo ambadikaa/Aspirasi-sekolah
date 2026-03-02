@@ -1,0 +1,122 @@
+/* ================================================
+   CARDS
+   ================================================ */
+
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    box-shadow: var(--shadow-lg);
+    margin-bottom: 1.5rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-xl);
+    border-color: var(--accent-primary);
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-card) 100%);
+    border-bottom: 2px solid var(--border-color);
+    color: var(--text-primary);
+    font-weight: 600;
+    padding: 1.25rem 1.5rem;
+    border-radius: 1rem 1rem 0 0;
+}
+
+.card-body {
+    padding: 1.5rem;
+    color: var(--text-secondary);
+}
+
+/* ================================================
+   STATISTIC CARDS
+   ================================================ */
+
+.stat-card {
+    background: var(--bg-card);
+    border-left: 4px solid;
+    padding: 1.75rem;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+    transition: all 0.5s;
+}
+
+.stat-card:hover::before {
+    top: -100%;
+    right: -100%;
+}
+
+.stat-card.primary {
+    border-left-color: var(--accent-primary);
+    background: linear-gradient(135deg, var(--bg-card) 0%, rgba(59, 130, 246, 0.1) 100%);
+}
+
+.stat-card.success {
+    border-left-color: var(--accent-success);
+    background: linear-gradient(135deg, var(--bg-card) 0%, rgba(16, 185, 129, 0.1) 100%);
+}
+
+.stat-card.warning {
+    border-left-color: var(--accent-warning);
+    background: linear-gradient(135deg, var(--bg-card) 0%, rgba(245, 158, 11, 0.1) 100%);
+}
+
+.stat-card.danger {
+    border-left-color: var(--accent-danger);
+    background: linear-gradient(135deg, var(--bg-card) 0%, rgba(239, 68, 68, 0.1) 100%);
+}
+
+.stat-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: var(--shadow-xl);
+}
+
+.compact-card {
+    border-radius: 0.75rem;
+}
+
+.compact-card .card-header {
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+}
+
+.compact-card .card-body {
+    padding: 0.75rem 1rem;
+}
+
+.compact-card .table {
+    margin-bottom: 0;
+    font-size: 0.85rem;
+}
+
+.compact-card .table thead th {
+    padding: 0.6rem 0.75rem;
+    font-size: 0.7rem;
+}
+
+.compact-card .table tbody td {
+    padding: 0.6rem 0.75rem;
+}
+
+.compact-card .badge {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.75rem;
+}
+.sidebar {
+    width: 300px;
+    min-height: 100vh;
+}
